@@ -27,32 +27,43 @@ jobs:
         run: |
           echo "Checking project folders..."
 
-          test -d frontend
-          test -d backend
-          test -d docs
-
-          echo "All project folders exist."
+          for folder in frontend backend docs; do
+            if [ -d "$folder" ]; then
+              echo "PASS: $folder exists."
+            else
+              echo "FAIL: $folder is missing."
+              exit 1
+            fi
+          done
 
       - name: Check Documentation Folder
         run: |
-          echo "Checking documentation..."
-
-          test -d docs/configuration-management
-
-          echo "Configuration management folder exists."
+          if [ -d "docs/configuration-management" ]; then
+            echo "PASS: Configuration management folder exists."
+          else
+            echo "FAIL: Configuration management folder is missing."
+            exit 1
+          fi
 
       - name: Check Configuration Management Files
         run: |
-          echo "Checking Part C files..."
+          files=(
+            "CSA_Database.md"
+            "Change_Log.md"
+            "CI_Status_Summary.md"
+            "CR_Status_Summary.md"
+            "Traceability_Matrix.md"
+            "CR_Statistics.md"
+          )
 
-          test -f docs/configuration-management/CSA_Database.md
-          test -f docs/configuration-management/Change_Log.md
-          test -f docs/configuration-management/CI_Status_Summary.md
-          test -f docs/configuration-management/CR_Status_Summary.md
-          test -f docs/configuration-management/Traceability_Matrix.md
-          test -f docs/configuration-management/CR_Statistics.md
-
-          echo "All six documentation files exist."
+          for file in "${files[@]}"; do
+            if [ -f "docs/configuration-management/$file" ]; then
+              echo "PASS: $file exists."
+            else
+              echo "FAIL: $file is missing."
+              exit 1
+            fi
+          done
 
       - name: CI Completed
-        run: echo "Repository checks completed successfully!"
+        run: echo "All repository checks passed!"
