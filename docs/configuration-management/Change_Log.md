@@ -2,8 +2,6 @@
 
 ## 1. Introduction
 
-## 1. Introduction
-
 This document records the change requests submitted for the Student Counselling Appointment System.
 
 All four change requests are currently listed under the Backlog status in GitHub. However, based on the approval information recorded in each issue, CR-001, CR-002 and CR-003 are approved, while CR-004 is rejected.
