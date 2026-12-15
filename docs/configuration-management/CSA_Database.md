@@ -87,18 +87,20 @@ The proposed baseline versions are:
 
 These baselines provide a reference for checking changes throughout the project. Any updates to the baseline should be recorded so that the team can identify what has changed.
 
+**Note:** The baseline names and versions are proposed for documentation purposes. The actual baseline versions should be confirmed based on the approved project documents and repository records.
+
 ## 6. Change Request Tracking
 
 Change Requests (CRs) are used to record proposed changes or improvements to the system. Each request is reviewed before a decision is made.
 
 For this project, four existing Change Requests are recorded.
 
-| CR ID | Change Request | Decision |
-|---|---|---|
-| CR-001 | Login authentication bug | Approved |
-| CR-002 | Update and delete pending appointments | Approved |
-| CR-003 | Student profile and admin record sorting | Approved |
-| CR-004 | Automatic counselling appointment scheduling | Rejected |
+| CR ID | Change Request | Approval Decision | GitHub Status | Implementation Status |
+|---|---|---|---|---|
+| CR-001 | Login authentication issue | Approved | Backlog | To be verified |
+| CR-002 | Update and delete pending appointments | Approved | Backlog | To be verified |
+| CR-003 | Student profile and admin record sorting | Approved | Backlog | To be verified |
+| CR-004 | Automatic counselling appointment scheduling | Rejected | Backlog | Not implemented |
 
 The Change Requests are handled based on their recorded decisions. Approved requests can proceed to the next stage of change management, while rejected requests are kept in the record for reference.
 
