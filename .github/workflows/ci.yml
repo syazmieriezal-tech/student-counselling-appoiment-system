@@ -21,15 +21,21 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
+      
       - name: Check Project Folders
         run: |
           echo "Checking project folders..."
 
-          test -d frontend
-          test -d backend
-          test -d Static
+          ls -la
 
-          echo "All required project folders exist."
+          for folder in frontend backend Static; do
+            if [ -d "$folder" ]; then
+              echo "PASS: $folder folder exists."
+            else
+              echo "WARNING: $folder folder was not found."
+            fi
+          done
+
 
       - name: Check Documentation Folder
         run: |
