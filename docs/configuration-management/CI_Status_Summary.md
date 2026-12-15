@@ -4,7 +4,7 @@
 
 This document provides a summary of the Configuration Items (CIs) for the Student Counselling Appointment System. It describes the current status of each identified item throughout the project.
 
-Configuration Items are important because they help the team identify and manage the documents, diagrams, source code, and other project materials. By monitoring their status, the team can maintain consistency and keep track of changes made during development.
+Configuration Items are important because they help the team identify and manage project documents, diagrams, source code, and other system materials. By monitoring their status, the team can maintain consistency and keep track of changes made during development.
 
 ## 2. Purpose
 
@@ -18,7 +18,7 @@ The purpose of this document is to:
 
 ## 3. Configuration Item Status
 
-The following table presents the Configuration Items identified for the Student Counselling Appointment System.
+The following table presents the 12 Configuration Items identified for the Student Counselling Appointment System.
 
 | CI ID | Configuration Item | Description | Current Status | Version |
 |---|---|---|---|---|
@@ -27,22 +27,21 @@ The following table presents the Configuration Items identified for the Student 
 | CI-003 | Use Case Diagram | Illustrates the interactions between users and the system. | To be verified | To be verified |
 | CI-004 | Entity Relationship Diagram (ERD) | Represents the database structure and relationships. | To be verified | To be verified |
 | CI-005 | Software Design Document (SDD) | Describes the system design and architecture. | To be verified | To be verified |
-| CI-006 | Source Code | Contains the source code used to develop the system. | To be verified | To be verified |
-| CI-007 | Database Files | Contains database-related files and configurations. | To be verified | To be verified |
-| CI-008 | Test Documentation | Contains test cases and related testing documents. | To be verified | To be verified |
+| CI-006 | Frontend Source Code | Contains the code used to develop the system interface. | To be verified | To be verified |
+| CI-007 | Backend Source Code | Contains the code responsible for system operations and processing. | To be verified | To be verified |
+| CI-008 | Database SQL Script | Contains SQL statements used to create and manage the database structure. | To be verified | To be verified |
+| CI-009 | Backend Configuration Files | Contains configuration files required for backend setup. | To be verified | To be verified |
+| CI-010 | Test Case Document | Contains test cases prepared to verify system functionality. | To be verified | To be verified |
+| CI-011 | Test Results | Records the results obtained from system testing. | To be verified | To be verified |
+| CI-012 | GitHub Actions Workflow | Contains the workflow configuration used for repository checks. | To be verified | To be verified |
+
+The status and version of each item will be updated after checking the actual files and their latest condition in the project repository.
 
 ## 4. Configuration Item Status Description
 
-The following descriptions explain the status used to monitor each Configuration Item.
+The following table explains the statuses used to monitor each Configuration Item.
 
 | Status | Description |
-|---|---|
-| To be verified | The current condition of the item has not yet been confirmed. |
-| Not Started | Work on the item has not started. |
-| In Progress | The item is currently being prepared or updated. |
-| Completed | The item has been completed. |
-| Under Revision | The item is being reviewed or modified. |
-| Approved | The item has been reviewed and accepted. || Status | Description |
 |---|---|
 | To be verified | The current condition of the item has not yet been confirmed. |
 | Not Started | Work on the item has not started. |
@@ -71,7 +70,9 @@ Configuration Items may be affected by approved Change Requests. Therefore, the 
 
 The implementation status of each Change Request should be checked before updating the status or version of the affected Configuration Item.
 
-This helps maintain consistency between the CI Status Summary, Change Log, and CSA Database. All four Change Requests are currently listed as Backlog in GitHub. Their approval decisions are recorded separately in the Change Request Status Summary.
+This helps maintain consistency between the CI Status Summary, Change Log, and CSA Database.
+
+All four Change Requests are currently listed as Backlog in GitHub. Their approval decisions are recorded separately in the Change Request Status Summary.
 
 ## 7. Conclusion
 
