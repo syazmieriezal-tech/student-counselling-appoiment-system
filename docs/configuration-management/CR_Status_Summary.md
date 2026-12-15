@@ -2,9 +2,9 @@
 
 ## 1. Introduction
 
-This document provides a summary of the Change Requests (CRs) for the Student Counselling Appointment System. It records the status and decisions made for each request during the project.
+This document records the change requests submitted for the Student Counselling Appointment System.
 
-Change Requests are used when a team member identifies a feature, issue, or improvement that may require changes to the system. Each request needs to be reviewed before any changes are made.
+All four change requests are currently listed under the Backlog status in GitHub. However, based on the approval information recorded in each issue, CR-001, CR-002 and CR-003 are approved, while CR-004 is rejected.
 
 ## 2. Purpose
 
@@ -20,12 +20,12 @@ The purpose of this document is to:
 
 The following table shows the four Change Requests identified for the project.
 
-| CR ID | Change Request | Decision | Implementation Status |
-|---|---|---|---|
-| CR-001 | Fix the login authentication issue. | Approved | To be verified |
-| CR-002 | Add the function to update and delete pending appointments. | Approved | To be verified |
-| CR-003 | Improve the student profile and admin record sorting. | Approved | To be verified |
-| CR-004 | Implement automatic counselling appointment scheduling. | Rejected | Not implemented |
+| CR ID | Change Request | Approval Decision | GitHub Status | Implementation Status |
+|---|---|---|---|---|
+| CR-001 | Fix the login authentication issue. | Approved | Backlog | To be verified |
+| CR-002 | Add the function to update and delete pending appointments. | Approved | Backlog | To be verified |
+| CR-003 | Improve the student profile and admin record sorting. | Approved | Backlog | To be verified |
+| CR-004 | Implement automatic counselling appointment scheduling. | Rejected | Backlog | Not implemented |
 
 ## 4. Change Request Details
 
