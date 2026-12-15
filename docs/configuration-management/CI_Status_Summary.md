@@ -38,6 +38,14 @@ The following descriptions explain the status used to monitor each Configuration
 | Status | Description |
 |---|---|
 | To be verified | The current condition of the item has not yet been confirmed. |
+| Not Started | Work on the item has not started. |
+| In Progress | The item is currently being prepared or updated. |
+| Completed | The item has been completed. |
+| Under Revision | The item is being reviewed or modified. |
+| Approved | The item has been reviewed and accepted. || Status | Description |
+|---|---|
+| To be verified | The current condition of the item has not yet been confirmed. |
+| Not Started | Work on the item has not started. |
 | In Progress | The item is currently being prepared or updated. |
 | Completed | The item has been completed. |
 | Under Revision | The item is being reviewed or modified. |
@@ -63,7 +71,7 @@ Configuration Items may be affected by approved Change Requests. Therefore, the 
 
 The implementation status of each Change Request should be checked before updating the status or version of the affected Configuration Item.
 
-This helps maintain consistency between the CI Status Summary, Change Log, and CSA Database.
+This helps maintain consistency between the CI Status Summary, Change Log, and CSA Database. All four Change Requests are currently listed as Backlog in GitHub. Their approval decisions are recorded separately in the Change Request Status Summary.
 
 ## 7. Conclusion
 
