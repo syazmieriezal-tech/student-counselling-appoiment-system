@@ -18,7 +18,7 @@ The purpose of this document is to:
 
 ## 3. Change Request Summary
 
-Based on the four Change Requests recorded in the project, the summary is shown below.
+Based on the four Change Requests recorded in the project, the summary is shown below. All four Change Requests are currently listed as Backlog in GitHub. The statistics below are based on their approval decisions, not their GitHub workflow status.
 
 | Category | Total |
 |---|---:|
