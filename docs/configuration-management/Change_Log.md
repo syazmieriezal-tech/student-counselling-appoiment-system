@@ -2,9 +2,11 @@
 
 ## 1. Introduction
 
-This document records the changes requested for the Student Counselling Appointment System. It is used to keep track of the Change Requests (CRs), their decisions, and the changes made or planned for the system.
+## 1. Introduction
 
-The change log also helps the team monitor the history of changes and maintain proper documentation throughout the project.
+This document records the change requests submitted for the Student Counselling Appointment System.
+
+All four change requests are currently listed under the Backlog status in GitHub. However, based on the approval information recorded in each issue, CR-001, CR-002 and CR-003 are approved, while CR-004 is rejected.
 
 ## 2. Purpose
 
