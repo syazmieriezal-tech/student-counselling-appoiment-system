@@ -22,12 +22,12 @@ The following table shows the relationship between the identified Change Request
 
 | CR ID | Change Request | Related CI | Approval Decision | GitHub Status | Implementation Status |
 |---|---|---|---|---|---|
-| CR-001 | Fix the login authentication issue. | CI-006, CI-007 | Approved | Backlog | To be verified |
-| CR-002 | Add the function to update and delete pending appointments. | CI-006, CI-007 | Approved | Backlog | To be verified |
-| CR-003 | Improve the student profile and admin record sorting. | CI-006, CI-007 | Approved | Backlog | To be verified |
+| CR-001 | Fix the login authentication issue. | CI-006, CI-007, CI-009 | Approved | Backlog | To be verified |
+| CR-002 | Add the function to update and delete pending appointments. | CI-006, CI-007, CI-008 | Approved | Backlog | To be verified |
+| CR-003 | Improve the student profile and admin record sorting. | CI-006, CI-007, CI-008 | Approved | Backlog | To be verified |
 | CR-004 | Implement automatic counselling appointment scheduling. | To be confirmed | Rejected | Backlog | Not implemented |
 
-**Note:** The CI references are preliminary and have not yet been verified against the actual project files. They should be updated after checking the affected Configuration Items.
+**Note:** The CI references are preliminary mappings based on the proposed Configuration Item list in `CSA_Database.md`. They should be verified against the actual project files before being treated as confirmed relationships.
 
 
 ## 4. Configuration Item Reference
@@ -36,14 +36,18 @@ The following table refers to the Configuration Items listed in `CI_Status_Summa
 
 | CI ID | Configuration Item | Description |
 |---|---|---|
-| CI-001 | Software Requirements Specification (SRS) | Describes the functional and non-functional requirements of the system. |
-| CI-002 | User Stories | Describes the system requirements from the user's perspective. |
-| CI-003 | Use Case Diagram | Shows the interactions between users and the system. |
-| CI-004 | Entity Relationship Diagram (ERD) | Shows the database entities and their relationships. |
-| CI-005 | Software Design Document (SDD) | Describes the system design and architecture. |
-| CI-006 | Source Code | Contains the frontend and backend code of the system. |
-| CI-007 | Database Files | Contains the database structure and related data files. |
-| CI-008 | Test Documentation | Contains the system testing documents and test results.
+| CI-001 | Software Requirements Specification (SRS) | Contains the functional and non-functional requirements of the system. |
+| CI-002 | User Stories | Describes the system requirements from the users' point of view. |
+| CI-003 | Use Case Diagram | Shows the interaction between users and the system. |
+| CI-004 | Entity Relationship Diagram (ERD) | Describes the database structure and relationships. |
+| CI-005 | Software Design Document (SDD) | Contains the design information of the system. |
+| CI-006 | Frontend Source Code | Contains the user interface implementation. |
+| CI-007 | Backend Source Code | Contains the server-side implementation and system logic. |
+| CI-008 | Database SQL Script | Contains the database structure and related SQL statements. |
+| CI-009 | Backend Configuration Files | Contains configuration files required by the backend. |
+| CI-010 | Test Case Document | Contains the test cases prepared for system testing. |
+| CI-011 | Test Results | Records the results obtained from software testing. |
+| CI-012 | GitHub Actions Workflow | Contains the workflow configuration used for CI/CD activities. |
 
 
 ## 5. Traceability Matrix Maintenance
