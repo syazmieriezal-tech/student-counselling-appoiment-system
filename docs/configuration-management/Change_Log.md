@@ -20,12 +20,12 @@ The purpose of this change log is to:
 
 The following table summarises the Change Requests identified for the Student Counselling Appointment System.
 
-| CR ID | Change Request Description | Decision | Implementation Status |
-|---|---|---|---|
-| CR-001 | Fix the login authentication issue. | Approved | To be verified |
-| CR-002 | Add the function to update and delete pending appointments. | Approved | To be verified |
-| CR-003 | Improve the student profile and admin record sorting. | Approved | To be verified |
-| CR-004 | Implement automatic counselling appointment scheduling. | Rejected | Not implemented |
+| CR ID | Change Request Description | Approval Decision | GitHub Status | Implementation Status |
+|---|---|---|---|---|
+| CR-001 | Fix the login authentication issue. | Approved | Backlog | To be verified |
+| CR-002 | Add the function to update and delete pending appointments. | Approved | Backlog | To be verified |
+| CR-003 | Improve the student profile and admin record sorting. | Approved | Backlog | To be verified |
+| CR-004 | Implement automatic counselling appointment scheduling. | Rejected | Backlog | Not implemented |
 
 ## 4. Change Request Details
 
