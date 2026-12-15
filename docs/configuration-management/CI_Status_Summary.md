@@ -1,0 +1,72 @@
+# Configuration Item Status Summary
+
+## 1. Introduction
+
+This document provides a summary of the Configuration Items (CIs) for the Student Counselling Appointment System. It describes the current status of each identified item throughout the project.
+
+Configuration Items are important because they help the team identify and manage the documents, diagrams, source code, and other project materials. By monitoring their status, the team can maintain consistency and keep track of changes made during development.
+
+## 2. Purpose
+
+The purpose of this document is to:
+
+- Identify the Configuration Items involved in the project.
+- Monitor the current status of each Configuration Item.
+- Record the version of each item.
+- Identify items that require updates or verification.
+- Support Configuration Status Accounting activities.
+
+## 3. Configuration Item Status
+
+The following table presents the Configuration Items identified for the Student Counselling Appointment System.
+
+| CI ID | Configuration Item | Description | Current Status | Version |
+|---|---|---|---|---|
+| CI-001 | Software Requirements Specification (SRS) | Documents the system requirements and specifications. | To be verified | To be verified |
+| CI-002 | User Stories | Describes the system requirements from the user's perspective. | To be verified | To be verified |
+| CI-003 | Use Case Diagram | Illustrates the interactions between users and the system. | To be verified | To be verified |
+| CI-004 | Entity Relationship Diagram (ERD) | Represents the database structure and relationships. | To be verified | To be verified |
+| CI-005 | Software Design Document (SDD) | Describes the system design and architecture. | To be verified | To be verified |
+| CI-006 | Source Code | Contains the source code used to develop the system. | To be verified | To be verified |
+| CI-007 | Database Files | Contains database-related files and configurations. | To be verified | To be verified |
+| CI-008 | Test Documentation | Contains test cases and related testing documents. | To be verified | To be verified |
+
+## 4. Configuration Item Status Description
+
+The following descriptions explain the status used to monitor each Configuration Item.
+
+| Status | Description |
+|---|---|
+| To be verified | The current condition of the item has not yet been confirmed. |
+| In Progress | The item is currently being prepared or updated. |
+| Completed | The item has been completed. |
+| Under Revision | The item is being reviewed or modified. |
+| Approved | The item has been reviewed and accepted. |
+
+The status of each Configuration Item should be updated based on the actual condition of the project files and documents.
+
+## 5. Configuration Item Monitoring
+
+The team should monitor Configuration Items regularly to ensure that project information remains accurate and consistent.
+
+The following activities are recommended:
+
+1. Check whether each Configuration Item is available in the project repository.
+2. Review the latest version of each item.
+3. Update the status when changes are made.
+4. Record approved changes in the Change Log.
+5. Ensure that related project documents are updated when necessary.
+
+## 6. Relationship with Change Requests
+
+Configuration Items may be affected by approved Change Requests. Therefore, the team should identify the related CI whenever a change is approved and implemented.
+
+The implementation status of each Change Request should be checked before updating the status or version of the affected Configuration Item.
+
+This helps maintain consistency between the CI Status Summary, Change Log, and CSA Database.
+
+## 7. Conclusion
+
+The Configuration Item Status Summary provides an overview of the items involved in the Student Counselling Appointment System. It helps the team monitor project documents and system components throughout the project.
+
+Regular monitoring and updating of Configuration Item information can help maintain consistency, improve change tracking, and support effective configuration management.
