@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-This document presents the Traceability Matrix for the Student Counselling Appointment System. It shows the relationship between the Change Requests (CRs) and Configuration Items (CIs) involved in the project.
+This document presents the Traceability Matrix for the Student Counselling Appointment System (SCAS). It shows the relationship between the Change Requests (CRs) and Configuration Items (CIs) involved in the project.
 
 The matrix helps the team identify which parts of the system may be affected by a requested change. It also makes it easier to track changes and maintain consistency between project documents and system components.
 
@@ -22,33 +22,32 @@ The following table shows the relationship between the identified Change Request
 
 | CR ID | Change Request | Related CI | Approval Decision | GitHub Status | Implementation Status |
 |---|---|---|---|---|---|
-| CR-001 | Fix the login authentication issue. | CI-006, CI-007, CI-009 | Approved | Backlog | To be verified |
-| CR-002 | Add the function to update and delete pending appointments. | CI-006, CI-007, CI-008 | Approved | Backlog | To be verified |
-| CR-003 | Improve the student profile and admin record sorting. | CI-006, CI-007, CI-008 | Approved | Backlog | To be verified |
+| CR-001 | Fix the login authentication issue. | SCAS-SRS-001, SCAS-SRC-001 | Approved | Backlog | To be verified |
+| CR-002 | Add the function to update and delete pending appointments. | SCAS-SRS-001, SCAS-SRC-002, SCAS-DB-001 | Approved | Backlog | To be verified |
+| CR-003 | Improve the student profile and admin record sorting. | SCAS-SRS-001, SCAS-SRC-003, SCAS-DB-001 | Approved | Backlog | To be verified |
 | CR-004 | Implement automatic counselling appointment scheduling. | To be confirmed | Rejected | Backlog | Not implemented |
 
-**Note:** The CI references are preliminary mappings based on the proposed Configuration Item list in `CSA_Database.md`. They should be verified against the actual project files before being treated as confirmed relationships.
-
+**Note:** The CI references are mapped according to the functions described in each Change Request and the Configuration Item Register in Part A. The exact affected files should still be checked when a change is implemented. CR-004 is not mapped to a specific CI because the request was rejected.
 
 ## 4. Configuration Item Reference
 
-The following table refers to the Configuration Items listed in `CI_Status_Summary.md`.
+The following table lists the 13 Configuration Items identified in the project.
 
 | CI ID | Configuration Item | Description |
 |---|---|---|
-| CI-001 | Software Requirements Specification (SRS) | Contains the functional and non-functional requirements of the system. |
-| CI-002 | User Stories | Describes the system requirements from the users' point of view. |
-| CI-003 | Use Case Diagram | Shows the interaction between users and the system. |
-| CI-004 | Entity Relationship Diagram (ERD) | Describes the database structure and relationships. |
-| CI-005 | Software Design Document (SDD) | Contains the design information of the system. |
-| CI-006 | Frontend Source Code | Contains the user interface implementation. |
-| CI-007 | Backend Source Code | Contains the server-side implementation and system logic. |
-| CI-008 | Database SQL Script | Contains the database structure and related SQL statements. |
-| CI-009 | Backend Configuration Files | Contains configuration files required by the backend. |
-| CI-010 | Test Case Document | Contains the test cases prepared for system testing. |
-| CI-011 | Test Results | Records the results obtained from software testing. |
-| CI-012 | GitHub Actions Workflow | Contains the workflow configuration used for CI/CD activities. |
-
+| SCAS-SRS-001 | Software Requirements Specification (SRS) | Contains the functional and non-functional requirements of the system. |
+| SCAS-SDD-001 | Software Design Document (SDD) | Contains the design information and technical details of the system. |
+| SCAS-ERD-001 | Entity Relationship Diagram (ERD) | Describes the database structure and relationships. |
+| SCAS-UCD-001 | UML Use Case Diagram | Shows the interactions between users and the system. |
+| SCAS-ARC-001 | System Architecture Diagram | Shows the overall structure and components of the system. |
+| SCAS-SRC-001 | Authentication Module | Contains the source code related to user authentication. |
+| SCAS-SRC-002 | Student Appointment Module | Contains the source code for student appointment functions. |
+| SCAS-SRC-003 | Admin Management Module | Contains the source code for administrative appointment management. |
+| SCAS-DB-001 | Database | Contains the SQL scripts used to initialise and populate the database. |
+| SCAS-TST-001 | Test Cases and QA Results | Contains test cases and records the results of system testing. |
+| SCAS-DOC-001 | Release Notes | Records information about the system release and its changes. |
+| SCAS-CFG-001 | GitHub Actions Workflow | Contains the workflow configuration used for repository checks. |
+| SCAS-CFG-002 | PostgreSQL Service Configuration | Contains the Docker Compose configuration for the PostgreSQL service. |
 
 ## 5. Traceability Matrix Maintenance
 
@@ -62,8 +61,12 @@ The team should ensure that:
 4. Any changes to Configuration Items are recorded.
 5. The matrix is reviewed regularly to maintain accurate information.
 
+When an approved Change Request is implemented, the team should review the affected Configuration Items and update their version or status if necessary.
+
+Rejected Change Requests should remain in the matrix as records, even though no implementation is carried out.
+
 ## 6. Conclusion
 
 The Traceability Matrix helps the team identify the relationship between Change Requests and Configuration Items in the Student Counselling Appointment System.
 
-It provides a reference for tracking the affected system components and monitoring requested changes. By maintaining this document, the team can keep configuration records organised and ensure that changes are properly tracked throughout the project.
+It provides a reference for tracking affected system components and monitoring requested changes. By maintaining this document, the team can keep configuration records organised and ensure that changes are properly tracked throughout the project.
