@@ -2,9 +2,9 @@
 
 ## 1. Introduction
 
-This document provides a summary of the Configuration Items (CIs) for the Student Counselling Appointment System. It describes the current status of each identified item throughout the project.
+This document provides a summary of the Configuration Items (CIs) identified for the Student Counselling Appointment System (SCAS). It describes the current status and version of each item throughout the project.
 
-Configuration Items are important because they help the team identify and manage project documents, diagrams, source code, and other system materials. By monitoring their status, the team can maintain consistency and keep track of changes made during development.
+Configuration Items include project documents, diagrams, source code, database scripts, and configuration files. Monitoring these items helps the team keep project information organised and track changes during system development.
 
 ## 2. Purpose
 
@@ -18,24 +18,25 @@ The purpose of this document is to:
 
 ## 3. Configuration Item Status
 
-The following table presents the 12 Configuration Items identified for the Student Counselling Appointment System.
+The following table presents the 13 Configuration Items identified for the Student Counselling Appointment System.
 
 | CI ID | Configuration Item | Description | Current Status | Version |
 |---|---|---|---|---|
-| CI-001 | Software Requirements Specification (SRS) | Documents the system requirements and specifications. | To be verified | To be verified |
-| CI-002 | User Stories | Describes the system requirements from the user's perspective. | To be verified | To be verified |
-| CI-003 | Use Case Diagram | Illustrates the interactions between users and the system. | To be verified | To be verified |
-| CI-004 | Entity Relationship Diagram (ERD) | Represents the database structure and relationships. | To be verified | To be verified |
-| CI-005 | Software Design Document (SDD) | Describes the system design and architecture. | To be verified | To be verified |
-| CI-006 | Frontend Source Code | Contains the code used to develop the system interface. | To be verified | To be verified |
-| CI-007 | Backend Source Code | Contains the code responsible for system operations and processing. | To be verified | To be verified |
-| CI-008 | Database SQL Script | Contains SQL statements used to create and manage the database structure. | To be verified | To be verified |
-| CI-009 | Backend Configuration Files | Contains configuration files required for backend setup. | To be verified | To be verified |
-| CI-010 | Test Case Document | Contains test cases prepared to verify system functionality. | To be verified | To be verified |
-| CI-011 | Test Results | Records the results obtained from system testing. | To be verified | To be verified |
-| CI-012 | GitHub Actions Workflow | Contains the workflow configuration used for repository checks. | To be verified | To be verified |
+| SCAS-SRS-001 | Software Requirements Specification (SRS) | Documents the system requirements and specifications. | To be verified | To be verified |
+| SCAS-SDD-001 | Software Design Document (SDD) | Describes the system design and technical details. | To be verified | To be verified |
+| SCAS-ERD-001 | Entity Relationship Diagram (ERD) | Represents the database structure and relationships. | To be verified | To be verified |
+| SCAS-UCD-001 | UML Use Case Diagram | Illustrates interactions between users and the system. | To be verified | To be verified |
+| SCAS-ARC-001 | System Architecture Diagram | Shows the overall architecture and components of the system. | To be verified | To be verified |
+| SCAS-SRC-001 | Authentication Module | Contains the source code related to user authentication. | To be verified | To be verified |
+| SCAS-SRC-002 | Student Appointment Module | Contains the source code for student appointment functions. | To be verified | To be verified |
+| SCAS-SRC-003 | Admin Management Module | Contains the source code for administrative appointment management. | To be verified | To be verified |
+| SCAS-DB-001 | Database | Contains the SQL scripts used to initialise and populate the database. | To be verified | To be verified |
+| SCAS-TST-001 | Test Cases and QA Results | Contains test cases and records the results of system testing. | To be verified | To be verified |
+| SCAS-DOC-001 | Release Notes | Records information about the system release and its changes. | To be verified | To be verified |
+| SCAS-CFG-001 | GitHub Actions Workflow | Contains the workflow configuration used for repository checks. | To be verified | To be verified |
+| SCAS-CFG-002 | PostgreSQL Service Configuration | Contains the Docker Compose configuration for the PostgreSQL service. | To be verified | To be verified |
 
-The status and version of each item will be updated after checking the actual files and their latest condition in the project repository.
+The status and version of each item should be updated after checking the actual files and their latest condition in the project repository.
 
 ## 4. Configuration Item Status Description
 
@@ -56,7 +57,7 @@ The status of each Configuration Item should be updated based on the actual cond
 
 The team should monitor Configuration Items regularly to ensure that project information remains accurate and consistent.
 
-The following activities are recommended:
+The following activities are carried out or recommended for monitoring:
 
 1. Check whether each Configuration Item is available in the project repository.
 2. Review the latest version of each item.
@@ -76,6 +77,6 @@ All four Change Requests are currently listed as Backlog in GitHub. Their approv
 
 ## 7. Conclusion
 
-The Configuration Item Status Summary provides an overview of the items involved in the Student Counselling Appointment System. It helps the team monitor project documents and system components throughout the project.
+The Configuration Item Status Summary provides an overview of the 13 Configuration Items involved in the Student Counselling Appointment System. It helps the team monitor project documents and system components throughout the project.
 
 Regular monitoring and updating of Configuration Item information can help maintain consistency, improve change tracking, and support effective configuration management.
