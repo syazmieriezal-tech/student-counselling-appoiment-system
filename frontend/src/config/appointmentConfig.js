@@ -4,7 +4,14 @@
 export const appointmentConfig = {
     systemName: "Student Counselling Appointment System",
     defaultStatus: "Pending",
-    enabledFeatures: ["viewAppointments", "studentProfile", "sortByFaculty", "sortByMatricNumber"],
+    enabledFeatures: [
+        "viewAppointments",
+        "updateAppointment",
+        "deleteAppointment",
+        "studentProfile",
+        "sortByFaculty",
+        "sortByMatricNumber"
+    ],
     requireAuthentication: true,
     recordsPerPage: 10
 };
